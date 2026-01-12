@@ -1,0 +1,57 @@
+test_questions = [
+    "Where can I find housing information?",
+    "How do I join a student club or organization?",
+    "Who do I speak to about academic counseling?",
+    "How do I book an appointment with the dean or advisor?",
+    "Is there a lost and found on campus?",
+    "How do I replace a lost student ID?",
+    //"Where is the library and how do I borrow books?",
+    "Is there a health center on campus?",
+    "Can I get a certificate of enrollment or student status letter?",
+    "How do I apply to be a student representative?",
+    "How do I apply for graduation?",
+    "What are the graduation requirements?",
+    "When will the graduation ceremony take place?",
+    "How do I get my degree certificate?",
+    "What should I do if my name is misspelled on my certificate?",
+    "Are transcripts sent to employers?",
+    "Are transcripts sent to other schools?",
+    "How can I verify my academic records?",
+    "Can alumni request services from the office?",
+    "Where can I access past exam papers ?",
+    "Where can I access academic resources ?"
+    "Where can I pay my tuition fees?",
+    "Can I pay in installments?",
+    "How do I apply for a scholarship?",
+    "How do I apply for a bursary?",
+    "What financial aid options are available?",
+    "How do I get a fee structure?",
+    "How do I get an invoice?",
+    "Are there penalties for late fee payment?",
+    "Can I get a refund if I withdraw?",
+    "can I get help with internships?",
+    "can i get help with job placement?"
+    "are there work study programs?"
+    "How do I apply for a student loan?",
+    "How do I register for my courses?",
+    "What is the procedure for dropping or adding a course?",
+    "Where can I get my class schedule?",
+    "How do I access my academic transcript?",
+    "Can I get a letter of recommendation from the registrar?",
+    "What is the grading system here?",
+    "Where do I collect my student ID?",
+    "What happens if I miss an exam?",
+    "How do I apply for academic leave?",
+    "When will my final results be released?",
+    "What documents do I need for my application?",
+    "Can I track my admission status online?",
+    "How do I defer my admission?",
+    "What are the minimum entry requirements?",
+    "Can I transfer credits from another institution?",
+    "When will I receive my admission letter?"
+]
+
+for question in test_questions:
+    result = parse_question(question)
+    if not result.get("parsed"):
+        print(f"❌ Not parsed: {question}")
